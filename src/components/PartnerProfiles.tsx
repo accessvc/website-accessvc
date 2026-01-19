@@ -57,7 +57,7 @@ const PartnerProfiles = () => {
                 </a>
               )}
             </div>
-            <p className="text-lg font-medium text-accent mb-2">{partner.role}</p>
+            <p className="text-lg font-medium text-black mb-2">{partner.role}</p>
             <p className="text-base text-muted-foreground leading-relaxed mb-4">
               {partner.bio}
             </p>

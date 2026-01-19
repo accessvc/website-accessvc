@@ -1,8 +1,8 @@
 import Navigation from "@/components/Navigation";
 import { Card, CardContent } from "@/components/ui/card";
 import Footer from "@/components/Footer";
-import { MapPin, Mail } from "lucide-react";
-import ReactCountryFlag from "react-country-flag";
+import { Mail } from "lucide-react";
+// import ReactCountryFlag from "react-country-flag";
 
 const Contact = () => {
   return (
@@ -23,7 +23,7 @@ const Contact = () => {
           </div>
 
           {/* Send us a message */}
-          <div className="max-w-md mx-auto mb-16">
+          <div className="max-w-md mx-auto mb-48">
             <Card className="border-border bg-white/20 backdrop-blur-sm hover:bg-white/30 transition-all duration-300">
               <CardContent className="p-8">
                 <h2 className="text-2xl font-bold text-foreground mb-6">Send us a message</h2>
@@ -37,7 +37,7 @@ const Contact = () => {
             </Card>
           </div>
 
-          {/* Office Locations */}
+          {/* Office Locations
           <div className="space-y-6">
             <h2 className="text-2xl font-bold text-foreground mb-8 text-center">Our Offices</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
@@ -89,7 +89,7 @@ const Contact = () => {
                 </CardContent>
               </Card>
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
 

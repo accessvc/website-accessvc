@@ -46,7 +46,7 @@ const Managers = () => {
               }}
             />
             <p className="font-semibold text-foreground mb-1">{manager.name}</p>
-            <p className="text-sm font-medium text-accent mb-1">{role}</p>
+            <p className="text-sm font-medium text-black mb-1">{role}</p>
             <p className="text-sm text-muted-foreground font-medium uppercase tracking-wide mb-2">{location}</p>
             {expandedBios[index] && (
               <p className="text-sm text-muted-foreground leading-relaxed mb-3">{manager.bio}</p>

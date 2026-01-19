@@ -69,7 +69,7 @@ const Advisors = () => {
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-6">
         {advisors.slice(0, 5).map((advisor, index) => (
           <div key={index} className="text-center">
-            <img src={advisor.image} alt={advisor.name} className="w-26 h-26 mx-auto mb-3 object-cover transition-transform duration-300 hover:rotate-1 hover:shadow-md" />
+            <img src={advisor.image} alt={advisor.name} className="w-[9.5rem] h-[9.5rem] mx-auto mb-3 object-cover transition-transform duration-300 hover:rotate-1 hover:shadow-md" />
             <p className="font-semibold text-foreground mb-1">{advisor.name}</p>
             <p className="text-sm text-muted-foreground font-medium uppercase tracking-wide mb-2">{advisor.country}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">{advisor.bio}</p>
@@ -81,7 +81,7 @@ const Advisors = () => {
       <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
         {advisors.slice(5, 9).map((advisor, index) => (
           <div key={index} className="text-center">
-            <img src={advisor.image} alt={advisor.name} className="w-26 h-26 mx-auto mb-3 object-cover transition-transform duration-300 hover:rotate-1 hover:shadow-md" />
+            <img src={advisor.image} alt={advisor.name} className="w-[9.5rem] h-[9.5rem] mx-auto mb-3 object-cover transition-transform duration-300 hover:rotate-1 hover:shadow-md" />
             <p className="font-semibold text-foreground mb-1">{advisor.name}</p>
             <p className="text-sm text-muted-foreground font-medium uppercase tracking-wide mb-2">{advisor.country}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">{advisor.bio}</p>

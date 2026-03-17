@@ -5,7 +5,7 @@ const managers = [
   {
     name: "Yoko Ivan",
     country: "Portfolio Manager // South Korea / Indonesia",
-    bio: "Yoko is responsible for overall management of investment portfolios throughout the funds lifecycle. Prior to joining Access, he oversaw the management of over 200 investment portfolio companies in a Korean startup accelerator. Yoko built his career in the banking and finance industry in Singapore, including roles at UOB Kay Hian Securities and BNY Mellon. He graduated from Monash University and completed the CFA program. He has also earned the Microsoft Azure AI Engineer and Data Scientist certifications. ",
+    bio: "Yoko is responsible for overall management of investment portfolios and new deal sourcing. Yoko built his career in the banking and finance industry in Singapore, including roles at UOB Kay Hian Securities and BNY Mellon. He graduated from Monash University and completed the CFA program. He has also earned the Google Professional Machine Learning Engineer and Microsoft Azure AI Engineer certifications. ",
     image: "/profiles/yoko-profile.webp",
     linkedinUrl: "https://linkedin.com/in/yokoivan2707"
   },

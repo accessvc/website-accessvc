@@ -1,26 +1,10 @@
 import Navigation from "@/components/Navigation";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
 import Achievements from "@/components/Achievements";
-import { ArrowRight, Quote } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { Card, CardContent } from "@/components/ui/card";
 import Footer from "@/components/Footer";
-
-const partners = [
-  {
-    name: "Charles Rim",
-    role: "General Partner",
-    bio: "I started my career as a lawyer and investment banker for the first 14 years of my career. Thereafter, I have had roles as a CFO, CSO, M&A APAC Head, entrepreneur and adtech APAC growth leader before focusing on early stage investing. We understand the various challenges faced by entrepreneurs and have the experience and network to help. One of our key networks that we leverage is Google, where I led APAC M&A for 5 years. Ex-Googlers are pervasive throughout the ecosystem, and we are fortunate to have many as our investors, advisors/ mentors and entrepreneurs.",
-    image: "/profiles/cr-mainpage.webp"
-  },
-  {
-    name: "John Chang",
-    role: "General Partner",
-    bio: "In my 25+ years in finance and investment banking, I have witnessed several cycles of booms and busts. Venture capital is no different in this regard. I’ve learnt what truly matters is having a long term perspective and focusing on the right fundamentals. Leveraging the network of key players I’ve made throughout my career, I believe Access can add true value to the visionary founders that are striving to change the world. Access Ventures does not merely mean access to capital; we are a connection to a rich and cooperative ecosystem.",
-    image: "/profiles/jc-mainpage.webp"
-  }
-];
 
 const Index = () => {
   return (

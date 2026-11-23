@@ -4,15 +4,15 @@ import { Linkedin } from "lucide-react";
 const managers = [
   {
     name: "Yoko Ivan",
-    country: "Portfolio Manager // South Korea / Indonesia",
-    bio: "Yoko is responsible for overall management of investment portfolios and new deal sourcing. Yoko built his career in the banking and finance industry in Singapore, including roles at UOB Kay Hian Securities and BNY Mellon. He graduated from Monash University and completed the CFA program. He has also earned the Google Professional Machine Learning Engineer and Microsoft Azure AI Engineer certifications. ",
+    country: "Executive Director // South Korea / Indonesia",
+    bio: "Yoko is responsible for overall management of investment portfolios and new deal sourcing. Yoko built his career in the banking and finance industry in Singapore, including roles at UOB Kay Hian Securities and BNY Mellon. He graduated from Monash University and completed the CFA program. He has also earned the Google Professional Machine Learning Engineer and Microsoft Azure AI certifications. ",
     image: "/profiles/yoko-profile.webp",
     linkedinUrl: "https://linkedin.com/in/yokoivan2707"
   },
   {
     name: "Khoi Tran (Max)",
     country: "Principal // Vietnam",
-    bio: "Max is responsible for the origination and coverage of Vietnam and Philippines investments. Before joining Access Ventures, he was an equity fund manager at FPT Capital (Vietnam Japan Fund / 100M AUM).  Max holds a Bachelors of Science in Corporate Finance from Vietnam National Economics University and has passed the CFA Level I and II.",
+    bio: "Before joining Access Ventures, Max was an equity fund manager at FPT Capital (Vietnam Japan Fund with $100 million AUM).  Max holds a Bachelors of Science in Corporate Finance from Vietnam National Economics University and has passed the CFA Level I and II.",
     image: "/profiles/max-profile.webp",
     linkedinUrl: "https://linkedin.com/in/khoitm05"
   },

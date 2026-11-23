@@ -12,26 +12,15 @@ import Footer from "@/components/Footer";
 
 const companies = [
   {
-    name: "Seoul Robotics",
-    sectors: ["Mobility", "Logistics", "AI"],
+    name: "Spoon Labs",
+    sectors: ["Media", "B2C/Platform"],
     country: "South Korea",
     stage: "Series A",
-    firstInvested: "2020",
+    firstInvested: "2017",
     exit: "",
-    description: "Perception engine with LiDAR for autonomous driving in logistics environments",
-    logo: "/portfolios/seoulrobotics.webp",
-    website: "https://seoulrobotics.tech/"
-  },
-  {
-    name: "Coolmate",
-    sectors: ["Ecommerce", "B2C/Platform"],
-    country: "Vietnam",
-    stage: "Series A",
-    firstInvested: "2022",
-    exit: "",
-    description: "Digital-first D2C fashion brand",
-    logo: "/portfolios/coolmate.webp",
-    website: "https://www.coolmate.me/en"
+    description: "Operates audio live-streaming platform (Spoon) and a short-form video drama platform (Vigloo)",
+    logo: "/portfolios/spoon.webp",
+    website: "https://www.spoonlabs.com/kr/"
   },
   {
     name: "Staffinc",
@@ -45,15 +34,26 @@ const companies = [
     website: "https://staffinc.co/"
   },
   {
-    name: "Spoon Labs",
-    sectors: ["Media", "B2C/Platform"],
+    name: "Coolmate",
+    sectors: ["Ecommerce", "B2C/Platform"],
+    country: "Vietnam",
+    stage: "Series A",
+    firstInvested: "2022",
+    exit: "",
+    description: "Digital-first D2C fashion brand",
+    logo: "/portfolios/coolmate.webp",
+    website: "https://www.coolmate.me/en"
+  },
+  {
+    name: "Seoul Robotics",
+    sectors: ["Mobility", "Logistics", "AI"],
     country: "South Korea",
     stage: "Series A",
-    firstInvested: "2017",
+    firstInvested: "2020",
     exit: "",
-    description: "Operates audio live-streaming platform (Spoon) and a short-form video drama platform (Vigloo)",
-    logo: "/portfolios/spoon.webp",
-    website: "https://www.spoonlabs.com/kr/"
+    description: "Perception engine with LiDAR for autonomous driving in logistics environments",
+    logo: "/portfolios/seoulrobotics.webp",
+    website: "https://seoulrobotics.tech/"
   },
   {
     name: "M Village",
@@ -210,17 +210,6 @@ const companies = [
     website: "https://pfct.co.kr/en"
   },
   {
-    name: "ULIFT",
-    sectors: ["Edutech", "B2C/Platform"],
-    country: "South Korea",
-    stage: "Pre Series A",
-    firstInvested: "2023",
-    exit: "",
-    description: "Learning platform to help anyone easily master programming and AI concepts",
-    logo: "/portfolios/ulift.webp",
-    website: "https://codingvalley.com/"
-  },
-  {
     name: "Aitomatic",
     sectors: ["AI"],
     country: "Other",
@@ -276,17 +265,6 @@ const companies = [
     website: "https://viec.co/"
   },
   {
-    name: "Phlox",
-    sectors: ["B2C/Platform"],
-    country: "South Korea",
-    stage: "Pre Series A",
-    firstInvested: "2024",
-    exit: "",
-    description: "Building mobile commerce services",
-    logo: "/portfolios/phlox.webp",
-    website: "https://wishbucket.io/"
-  },
-  {
     name: "Perx Technologies",
     sectors: ["SaaS"],
     country: "Singapore",
@@ -296,6 +274,28 @@ const companies = [
     description: "Autonomous loyalty and customer engagement solution",
     logo: "/portfolios/perx.webp",
     website: "https://perxtech.com/"
+  },
+  {
+    name: "ULIFT",
+    sectors: ["Edutech", "B2C/Platform"],
+    country: "South Korea",
+    stage: "Pre Series A",
+    firstInvested: "2023",
+    exit: "",
+    description: "Learning platform to help anyone easily master programming and AI concepts",
+    logo: "/portfolios/ulift.webp",
+    website: "https://codingvalley.com/"
+  },
+  {
+    name: "Phlox",
+    sectors: ["B2C/Platform"],
+    country: "South Korea",
+    stage: "Pre Series A",
+    firstInvested: "2024",
+    exit: "",
+    description: "Building mobile commerce services",
+    logo: "/portfolios/phlox.webp",
+    website: "https://wishbucket.io/"
   },
   {
     name: "Akseleran",

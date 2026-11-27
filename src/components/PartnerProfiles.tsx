@@ -9,14 +9,7 @@ const partners = [
     pastCompanies: ["/logos/google.webp", "/logos/yahoo.webp", "/logos/draperathena.webp"],
     linkedinUrl: "https://linkedin.com/in/charles-rim-1258304"
   },
-  {
-    name: "John Chang",
-    role: "Venture Partner",
-    bio: "John is a Venture Partner and co-founder of Access Ventures. Prior to co-founding Access Ventures in 2017, John was the  Co-Head of Equities and  Distribution APAC for Barclays Capital. In this role, he was responsible for the management and strategic development of the firm's sales and distribution divisions for the investment bank in the Asia Pacific region.  He also served on the Global Equities Executive Committee and was the Chairman for Barclays Capital Taiwan Limited. Before his role at Barclays, John was the CEO of Deutsche Securities Korea and also the head of their Korean Equities business. He received his Bachelor of Arts in Psychology from Duke University and is currently based in Hong Kong.",
-    image: "/profiles/jc-mainpage.webp",
-    pastCompanies: ["/logos/barclays.webp", "/logos/deutschebank.webp"],
-    linkedinUrl: "https://linkedin.com/in/john-chang-93480664"
-  },
+
   {
     name: "David Lee",
     role: "Venture Partner",

@@ -30,7 +30,7 @@ const advisors = [
     bio: "Investor and entrepreneur, Founding Partner at Mahanusa Capital, ex-Commercial Banker, Investor and entrepreneur, Founding Partner at Mahanusa Capital, ex-Commercial Banker",
     image: "/profiles/Widjaja-Tannady.webp"
   },
-  // Second row - 4 advisors
+  // Second row - 5 advisors
   {
     name: "Henry Nguyen",
     country: "Vietnam",
@@ -54,6 +54,13 @@ const advisors = [
     country: "Vietnam",
     bio: "Serial Entrepreneur and angel investor in VN, Serial Entrepreneur (3 exits, including ARIMO acquired by Panasonic), Engineering Director at Google, Professor at HKUST, Stanford Ph.D",
     image: "/profiles/Christopher-Nguyen.webp"
+  },
+  {
+    name: "John Chang",
+    country: "Hong Kong",
+    bio: "Co-Head of Equities and Distribution APAC at Barclays Capital, Global Equities Executive Committee member and Chairman of Barclays Capital Taiwan, ex-CEO of Deutsche Securities Korea and head of its Korean Equities business",
+    image: "/profiles/jc-mainpage.webp",
+    imagePosition: "object-top"
   }
 ];
 
@@ -69,7 +76,7 @@ const Advisors = () => {
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-6">
         {advisors.slice(0, 5).map((advisor, index) => (
           <div key={index} className="text-center">
-            <img src={advisor.image} alt={advisor.name} className="w-[9.5rem] h-[9.5rem] mx-auto mb-3 object-cover transition-transform duration-300 hover:rotate-1 hover:shadow-md" />
+            <img src={advisor.image} alt={advisor.name} className={`w-[9.5rem] h-[9.5rem] mx-auto mb-3 object-cover ${advisor.imagePosition ?? ""} transition-transform duration-300 hover:rotate-1 hover:shadow-md`} />
             <p className="font-semibold text-foreground mb-1">{advisor.name}</p>
             <p className="text-sm text-muted-foreground font-medium uppercase tracking-wide mb-2">{advisor.country}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">{advisor.bio}</p>
@@ -77,11 +84,11 @@ const Advisors = () => {
         ))}
       </div>
       
-      {/* Second row - 4 advisors */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
-        {advisors.slice(5, 9).map((advisor, index) => (
+      {/* Second row - 5 advisors */}
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+        {advisors.slice(5, 10).map((advisor, index) => (
           <div key={index} className="text-center">
-            <img src={advisor.image} alt={advisor.name} className="w-[9.5rem] h-[9.5rem] mx-auto mb-3 object-cover transition-transform duration-300 hover:rotate-1 hover:shadow-md" />
+            <img src={advisor.image} alt={advisor.name} className={`w-[9.5rem] h-[9.5rem] mx-auto mb-3 object-cover ${advisor.imagePosition ?? ""} transition-transform duration-300 hover:rotate-1 hover:shadow-md`} />
             <p className="font-semibold text-foreground mb-1">{advisor.name}</p>
             <p className="text-sm text-muted-foreground font-medium uppercase tracking-wide mb-2">{advisor.country}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">{advisor.bio}</p>

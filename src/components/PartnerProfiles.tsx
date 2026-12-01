@@ -23,27 +23,21 @@ const partners = [
 type Partner = (typeof partners)[number];
 
 const PartnerCard = ({ partner, featured = false }: { partner: Partner; featured?: boolean }) => (
-  <div
-    className={
-      featured
-        ? "flex flex-col md:flex-row gap-8 md:gap-10 items-center bg-white/70 rounded-lg shadow-md p-6 md:p-10"
-        : "flex flex-col md:flex-row gap-8 items-center"
-    }
-  >
-    <div className="flex-shrink-0">
+  <div className="flex flex-col gap-6 h-full bg-white/70 rounded-lg shadow-md p-6 md:p-8">
+    <div className="flex justify-center">
       {partner.image.startsWith('/') ? (
         <img
           src={partner.image}
           alt={partner.name}
-          className={`${featured ? "w-72 h-80 shadow-lg" : "w-64 h-72"} object-cover rounded transition-all duration-300 hover:brightness-110 hover:shadow-md`}
+          className="w-56 h-64 object-cover rounded shadow-lg transition-all duration-300 hover:brightness-110 hover:shadow-md"
         />
       ) : (
         <div className="text-9xl">{partner.image}</div>
       )}
     </div>
     <div className="flex-1">
-      <div className="flex items-center gap-6 mb-1">
-        <h3 className={`${featured ? "text-3xl md:text-4xl" : "text-2xl"} font-bold text-foreground`}>{partner.name}</h3>
+      <div className="flex items-center gap-4 mb-1">
+        <h3 className="text-2xl md:text-3xl font-bold text-foreground">{partner.name}</h3>
         {partner.linkedinUrl && (
           <a
             href={partner.linkedinUrl}
@@ -51,15 +45,15 @@ const PartnerCard = ({ partner, featured = false }: { partner: Partner; featured
             rel="noopener noreferrer"
             className="text-primary hover:text-accent transition-colors duration-200"
           >
-            <Linkedin className={featured ? "w-6 h-6" : "w-5 h-5"} />
+            <Linkedin className="w-5 h-5" />
           </a>
         )}
       </div>
-      <p className={featured ? "text-xl font-semibold text-[hsl(158_64%_42%)] mb-3" : "text-lg font-medium text-black mb-2"}>{partner.role}</p>
-      <p className={`${featured ? "text-base md:text-lg text-foreground/80" : "text-base text-muted-foreground"} leading-relaxed mb-4`}>
+      <p className={featured ? "text-lg font-semibold text-[hsl(158_64%_42%)] mb-3" : "text-lg font-semibold text-black mb-3"}>{partner.role}</p>
+      <p className="text-base text-foreground/80 leading-relaxed mb-4">
         {partner.bio}
       </p>
-      <div className="flex flex-wrap gap-4 mb-4">
+      <div className="flex flex-wrap gap-4">
         {partner.pastCompanies.map((company, idx) => (
           <span key={idx} className={company.startsWith('/') ? "bg-transparent p-0" : "text-sm bg-secondary px-3 py-1 rounded-full text-secondary-foreground inline-flex items-center gap-1"}>
             {company.startsWith('/') ? <img src={company} alt={(company.split('/').pop() || '').replace(/\.webp$/, '').replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} className="w-20 h-20 object-contain" /> : company}
@@ -75,17 +69,13 @@ const PartnerProfiles = () => {
   const others = partners.filter((p) => p.role !== "General Partner");
 
   return (
-    <div className="mb-16">
-      <div className="space-y-12 mb-16">
-        {featured.map((partner) => (
-          <PartnerCard key={partner.name} partner={partner} featured />
-        ))}
-      </div>
-      <div className="space-y-12 md:px-10">
-        {others.map((partner) => (
-          <PartnerCard key={partner.name} partner={partner} />
-        ))}
-      </div>
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+      {featured.map((partner) => (
+        <PartnerCard key={partner.name} partner={partner} featured />
+      ))}
+      {others.map((partner) => (
+        <PartnerCard key={partner.name} partner={partner} />
+      ))}
     </div>
   );
 };
